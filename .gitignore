@@ -10,13 +10,11 @@ paper/*.out
 paper/*.blg
 paper/*.bbl
 paper/*.synctex.gz
-overleaf_LATS2027/*.aux
-overleaf_LATS2027/*.log
-overleaf_LATS2027/*.out
-overleaf_LATS2027/*.blg
-overleaf_LATS2027/*.bbl
 
-# Vivado scratch
+# Vivado outputs (rebuilt by hw/au15p_tap/scripts/build.sh; the measured bitstreams and their
+# per-tap STA are frozen in data/au15p_tap/build_frozen/) and scratch files
+hw/au15p_tap/build/
+hw/au15p_tap/build_run*.log
 .Xil/
 *.jou
 *.backup.log

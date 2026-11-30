@@ -12,6 +12,8 @@ import numpy as np
 from common import DATA, STEP_AU15P_HUB_PS, V, read_cols, read_csv_dicts
 
 D = os.path.join(DATA, "au15p")
+# The raw corner files are in Portuguese: column "placa" (board), values "placa A"/"placa B"
+# (boards 1 and 2 in the paper), and column "ponto" (corner point).
 
 
 def corners() -> dict:

@@ -23,7 +23,8 @@ import numpy as np
 from common import ROOT, STEP_TAP_PS
 from tap_analysis import STAGES, TAPDIR, load, margin_steps, split_sweeps
 
-BUILD = os.path.join(ROOT, "hw", "au15p_tap", "build")
+# per-tap STA of every measured build, frozen with its bitstream (hw/au15p_tap/build is not kept)
+BUILD = os.path.join(ROOT, "data", "au15p_tap", "build_frozen")
 # build folder -> implementation label. Placements A-D (four regions of the die, same RTL); a
 # trailing number is the clock period in ns of a variant that changes only the MMCM dividers of the
 # routed design (make_period.tcl; no number: 10 ns); ' and '' mark the designed guards
